@@ -3,6 +3,34 @@ Documentação do projeto do SSL da Equipe UnBall
 
 Rascunho: 
 
+Regras da competição (https://robocup-ssl.github.io/ssl-rules/sslrules.pdf ) 
+
+Tamanho 
+
+O robô deve caber dentro de um cilindro com 0.18m de largura e 0.15m de altura 
+
+ 
+
+Cores do casco 
+
+As cores devem ser as mesmas para todos os robôs sendo em um esquema de cor clara e cor escura 
+
+A cor deve cobrir ao menos 6cm da altura máxima do robô 
+
+O casco não pode ser refletivo para não interferir na visão 
+
+As cores não podem ser próximas das cores usadas nos padrões da visão e bola 
+
+As cores não podem sair durante os jogos 
+
+ 
+
+Ações do robô 
+
+O robô deve se movimentar no campo, respondendo aos eventos 
+
+Para participar do mundial, o robô deve chutar a bola 
+
 
 que precisamos fazer? 
 
