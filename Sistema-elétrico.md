@@ -1,4 +1,5 @@
 # Movimentação
-![GetImage (10)](https://github.com/user-attachments/assets/543a5636-75ba-4a4c-8436-53db028aa047)
+<img width="2415" alt="Diagrama eletronica ssl" src="https://github.com/user-attachments/assets/55e09457-4954-455f-b588-79d4734eab5b" />
+
 
 # Chute
