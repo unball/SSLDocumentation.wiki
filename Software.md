@@ -63,6 +63,8 @@ https://github.com/unball/FirmwareCentralSSL
 
 ## Comunicação
 
+PC -> roteador -> firmware central -> firmware periferico 
+
 
 # Visão
 
