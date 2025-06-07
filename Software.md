@@ -1,0 +1,8 @@
+# Firmware
+
+## Comunicação
+
+
+# Visão
+
+# Estratégia
