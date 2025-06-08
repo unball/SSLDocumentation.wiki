@@ -1,3 +1,0 @@
-SideBar
-Teste sidebar
-uepa
